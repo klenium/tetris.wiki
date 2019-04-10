@@ -1,0 +1,3 @@
+A projekt egy kis Tetris játékot valósít meg sok különféle programozási nyelven. A projekt előző félévben készült a témalaboratúrium tárgyhoz. Mivel ott előírás volt a tesztvezérelt fejlesztés, a projekt már sok egységtesztet tartalmaz.
+Ennek ellenére maradtak még benne hibák, amit ennél a tárgynál lehet javítani. A Tetris játék nagyon minimális, ám a modell lehetővé teszi a kibővítést, így újításokat is lehet nyomonkövetni.
+Elsősorban a Java-s projekten lesznek beüzemelve az eszközök. Idő függvényében a többi nyelvre is kiterjeszthető, a javított egységtesztek átvihetők.
